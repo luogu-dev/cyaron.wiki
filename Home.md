@@ -1,1 +1,1 @@
-Welcome to the cyaron wiki!
+[首页](/luogu-dev/cyaron/wiki/首页)
