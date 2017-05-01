@@ -17,5 +17,5 @@ Sequence(lambda i, f: f(i-1) + 1, {100: 101, 102: 103}) # f(i)=f(i-1)+1, f(100)=
 seq = Sequence(lambda i, f: f(i-1) + 2, [0, 2, 4])
 seq.get(3) # 6
 seq.get(4, 6) # [8, 10, 12]
-io.input_write(seq.get(7, 10)) # 可以直接传递给IO库，这条语句写入 14 16 18 20
+io.input_write(seq.get(7, 10)) # 可以直接传递给IO库，写入14 16 18 20
 ```
