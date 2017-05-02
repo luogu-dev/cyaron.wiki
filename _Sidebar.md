@@ -6,7 +6,7 @@
 
 [图 Graph]()
 
-[向量 Vector]()
+[向量 Vector](https://github.com/luogu-dev/cyaron/wiki/向量-Vector)
 
 [字符串 Str]()
 
