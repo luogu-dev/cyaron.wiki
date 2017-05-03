@@ -6,7 +6,9 @@
 
 [图 Graph]()
 
-[向量 Vector](https://github.com/luogu-dev/cyaron/wiki/向量-Vector)
+[多边形 Polygon]()
+
+[向量 Vector](https://github.com/luogu-dev/cyaron/wiki/%E5%90%91%E9%87%8F-Vector)
 
 [字符串 Str]()
 
