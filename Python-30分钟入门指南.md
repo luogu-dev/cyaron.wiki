@@ -26,7 +26,10 @@ Python2 和 Python3 有些不太兼容的地方，但是CYaRon尽可能两者都
 
 您也可以在github中下载或者clone。不过这一部分就没打算展开讲了。
 ### Linux（以NOI Linux为例）
+Ubuntu 16.04自带Python。
+教程待补充。
 
+## 入门指南正文
 ```python
 # 用井字符开头的是单行注释
 
