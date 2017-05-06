@@ -6,16 +6,24 @@
 - NOI Linux (Ubuntu) 自带Python，这意味着它可以是您在考场上虐题时的最佳拍档。
 ## 为什么我们要准备一个30分钟入门指南？
 按理说，在一个库中加入一个从零开始学习某语言的指南是挺搞笑的事情，但是为了节省您的学习成本，我们搬运了一个入门指南。
+
 Python2 和 Python3 有些不太兼容的地方，但是CYaRon尽可能两者都兼容。
+
 本教程讲述Python3。
+
 本指南部分转载自 https://learnxinyminutes.com/docs/python3/ 
 ## 环境安装
 ### Windows
 访问 https://www.python.org/downloads/ ，下载并安装。
+
 使用交互式界面，在开始菜单打开Python3 IDLE即可，您可以开始以下的教程代码。
+
 您也可以新建一个`filename.py`的文件，写上Python脚本，然后在命令行中输入`python filename.py`运行。您还可以用IDLE打开这个文件，按F5运行。
+
 您可以在命令提示符中输入`pip install cyaron`，安装CYaRon扩展。
+
 如果要更新CYaRon库，您可以输入`pip --upgrade`。
+
 您也可以在github中下载或者clone。不过这一部分就没打算展开讲了。
 ### Linux（以NOI Linux为例）
 
