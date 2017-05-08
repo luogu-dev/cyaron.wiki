@@ -4,7 +4,7 @@
 
 [输入输出 IO](https://github.com/luogu-dev/cyaron/wiki/输入输出-IO)
 
-[图 Graph]()
+[图 Graph](https://github.com/luogu-dev/cyaron/wiki/%E5%9B%BE-Graph)
 
 [多边形 Polygon]()
 
