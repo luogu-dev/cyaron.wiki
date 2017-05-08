@@ -10,7 +10,7 @@
 
 [向量 Vector](https://github.com/luogu-dev/cyaron/wiki/%E5%90%91%E9%87%8F-Vector)
 
-[字符串 String]()
+[字符串 String](https://github.com/luogu-dev/cyaron/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2-String)
 
 [序列 Sequence](https://github.com/luogu-dev/cyaron/wiki/序列-Sequence)
 
