@@ -1,1 +1,1 @@
-CYaRon Project by [Luogu](https://www.luogu.org)
+Project CYaRon by [Luogu](https://www.luogu.org) [贡献者名单](https://github.com/luogu-dev/cyaron/wiki/%E5%85%89%E8%8D%A3%E6%A6%9C)
