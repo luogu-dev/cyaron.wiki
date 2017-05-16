@@ -1,4 +1,4 @@
-[首页](https://github.com/luogu-dev/cyaron/wiki/首页)
+[首页](https://github.com/luogu-dev/cyaron/wiki)
 
 [Python快速入门](https://github.com/luogu-dev/cyaron/wiki/Python-30%E5%88%86%E9%92%9F%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97)
 
