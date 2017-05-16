@@ -8,7 +8,7 @@
 
 [图 Graph](https://github.com/luogu-dev/cyaron/wiki/%E5%9B%BE-Graph)
 
-[多边形 Polygon]()
+[多边形 Polygon](https://github.com/luogu-dev/cyaron/wiki/%E5%A4%9A%E8%BE%B9%E5%BD%A2-Polygon)
 
 [向量 Vector](https://github.com/luogu-dev/cyaron/wiki/%E5%90%91%E9%87%8F-Vector)
 
