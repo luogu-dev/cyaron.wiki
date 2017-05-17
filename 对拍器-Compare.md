@@ -30,3 +30,23 @@ Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", stop_on
 # 并在工作目录下输出a.exe.out, std.out, error_input.in三个文件方便您进一步调试。
 ```
 对于对拍程序的附加提示：CYaRon将每一个参数视为shell命令执行，也就是说在Linux下有必要写成`./a`, `./b`等。
+
+3. 使用其他比较器
+CYaRon内置`NOIPStyle`和`FullText`两种比较器，默认为`NOIPStyle`，更换比较器的方法如下：
+```python
+Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", grader="FullText")
+```
+您也可以自己撰写比较器，请参考如下的代码示例。
+```python
+from cyaron import *
+from cyaron.graders import CYaRonGraders
+
+@CYaRonGraders.grader("MyGrader")
+def my_grader(content, std):
+    if is_correct: # 请自行改为判断是否正确的逻辑
+        return True, None
+    else:
+        return False, "Answer incorrect!"
+
+Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", grader="MyGrader")
+```
