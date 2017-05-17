@@ -29,7 +29,11 @@ Compare.program("a.exe", "b.exe", "c.exe", input="data.in", std="std.out")
 # 当然input也可以简单地是文件，并以std.out这个输出文件的内容来对a.exe, b.exe, c.exe对拍。
 # 这里std也可以是IO对象。
 
-Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", stop_on_incorrect=True) 
+while True:
+    input_io = IO()
+    input_io.input_writeln(randint(1,100))
+    Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", stop_on_incorrect=True) 
+# 不断地生成测试数据（这里是1到100的随机数），然后放到a.exe，b.exe中，分别以std.exe为标准进行对拍比较
 # 出现错误时停下。假如a.exe出错，则会停下不再对拍b.exe，
 # 并在工作目录下输出a.exe.out, std.out, error_input.in三个文件方便您进一步调试。
 ```
