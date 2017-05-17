@@ -29,3 +29,4 @@ Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", stop_on
 # 出现错误时停下。假如a.exe出错，则会停下不再对拍b.exe，
 # 并在工作目录下输出a.exe.out, std.out, error_input.in三个文件方便您进一步调试。
 ```
+对于对拍程序的附加提示：CYaRon将每一个参数视为shell命令执行，也就是说在Linux下有必要写成`./a`, `./b`等。
