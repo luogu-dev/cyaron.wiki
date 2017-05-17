@@ -6,8 +6,9 @@ IO("test1.in", "test1.out") # test1.in, test1.out
 IO(file_prefix="test") # test.in, test.out
 IO(file_prefix="test", data_id=3) # test3.in, test3.out
 IO(file_prefix="test", data_id=6, input_suffix=".input", output_suffix=".answer") # test6.input, test6.answer
-IO("test2.in") # test2.in, 不建立.out
+IO("test2.in") # test2.in, .out文件生成为临时文件
 IO(file_prefix="test", data_id=5, disable_output=True) # test5.in, 不建立.out
+IO() # .in, .out文件均生成为临时文件，一般配合对拍器使用
 ```
 以上方法可以帮您创建一组测试数据的文件。其中使用`file_prefix`和`data_id`配合`for`循环可以较为方便地批量生成多个数据点。
 
