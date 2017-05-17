@@ -4,7 +4,8 @@
 1. 对拍输出文件
 ```python
 # 默认比较器为NOIP风格，忽略最后空行和行尾空格
-Compare.output("1.out", "2.out", std="std.out") # 以std.out为标准，对比1.out和2.out的正确性
+Compare.output("1.out", "2.out", std="std.out") 
+# 以std.out为标准，对比1.out和2.out的正确性
 
 std_io = IO()
 std_io.output_writeln(1, 2, 3) # 往std_io的output里写入一些东西
