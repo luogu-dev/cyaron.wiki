@@ -34,7 +34,7 @@ Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", stop_on
 3. 使用其他比较器
 CYaRon内置`NOIPStyle`和`FullText`两种比较器，默认为`NOIPStyle`，更换比较器的方法如下：
 ```python
-Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", grader="FullText")
+Compare.program("a.exe", input=input_io, std_program="std.exe", grader="FullText")
 ```
 您也可以自己撰写比较器，请参考如下的代码示例。
 ```python
@@ -48,5 +48,5 @@ def my_grader(content, std):
     else:
         return False, "Answer incorrect!"
 
-Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe", grader="MyGrader")
+Compare.program("a.exe", input=input_io, std_program="std.exe", grader="MyGrader")
 ```
