@@ -16,6 +16,6 @@
 
 [序列 Sequence](https://github.com/luogu-dev/cyaron/wiki/序列-Sequence)
 
-[对拍器 Compare]() 文档待补充
+[对拍器 Compare](https://github.com/luogu-dev/cyaron/wiki/%E5%AF%B9%E6%8B%8D%E5%99%A8-Compare)
 
 [光荣榜](https://github.com/luogu-dev/cyaron/wiki/光荣榜)
