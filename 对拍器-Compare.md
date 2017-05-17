@@ -17,9 +17,13 @@ Compare.output("1.out", "2.out", std=std_io)
 ```python
 input_io = IO()
 input_io.input_write("1111\n")
-Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe") 
+
+Compare.program("a.exe", input=input_io, std_program="std.exe") 
 # 以input_io这个IO对象中的input为stdin输入。
-# std.exe的输出为标准输出，以此为标准对拍a.exe, b.exe的输出。
+# std.exe的输出为标准输出，以此为标准对拍a.exe的输出。
+
+Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe") 
+# 和上面的方法类似，但是你可以以std.exe为标准对拍多个程序输出。
 
 Compare.program("a.exe", "b.exe", "c.exe", input="data.in", std="std.out") 
 # 当然input也可以简单地是文件，并以std.out这个输出文件的内容来对a.exe, b.exe, c.exe对拍。
