@@ -6,6 +6,8 @@
 
 [输入输出 IO](https://github.com/luogu-dev/cyaron/wiki/输入输出-IO)
 
+[工具函数](https://github.com/luogu-dev/cyaron/wiki/工具函数)
+
 [图 Graph](https://github.com/luogu-dev/cyaron/wiki/%E5%9B%BE-Graph)
 
 [多边形 Polygon](https://github.com/luogu-dev/cyaron/wiki/%E5%A4%9A%E8%BE%B9%E5%BD%A2-Polygon)
@@ -17,5 +19,7 @@
 [序列 Sequence](https://github.com/luogu-dev/cyaron/wiki/序列-Sequence)
 
 [对拍器 Compare](https://github.com/luogu-dev/cyaron/wiki/%E5%AF%B9%E6%8B%8D%E5%99%A8-Compare)
+
+[常用常数](https://github.com/luogu-dev/cyaron/wiki/常用常数)
 
 [光荣榜](https://github.com/luogu-dev/cyaron/wiki/光荣榜)
