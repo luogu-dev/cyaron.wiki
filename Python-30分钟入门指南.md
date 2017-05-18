@@ -20,14 +20,17 @@ Python2 和 Python3 有些不太兼容的地方，但是 CYaRon 尽可能两者�
 
 您也可以新建一个`filename.py`的文件，写上Python脚本，然后在命令行中输入`python filename.py`运行。您还可以用IDLE打开这个文件，按F5运行。
 
-您可以在命令提示符中输入`pip install cyaron`，安装CYaRon扩展。
+您可以在命令提示符中输入`pip install cyaron`，安装 CYaRon 。
 
-如果要更新CYaRon库，您可以输入`pip --upgrade`。
+如果要更新 CYaRon，您可以输入`pip --upgrade`。
 
 您也可以在github中下载或者clone。不过这一部分就没打算展开讲了。
 ### Linux（以NOI Linux为例）
-Ubuntu 16.04自带Python。
-教程待补充。
+绝大部分Linux发行版自带Python，无需特别安装。
+
+您可以在命令提示符中输入`pip install cyaron`，安装 CYaRon 。
+
+如果要更新 CYaRon，您可以输入`pip --upgrade`。
 
 ## 入门指南正文
 ```python
