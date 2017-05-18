@@ -26,9 +26,9 @@ Python2 和 Python3 有些不太兼容的地方，但是 CYaRon 尽可能两者�
 
 您也可以在 GitHub 中下载或者克隆。不过这一部分就没打算展开讲了。
 
-### Linux
+### macOS、Linux
 
-绝大部分 Linux 发行版自带 Python，无需特别安装。
+macOS 以及绝大部分 Linux 发行版自带 Python，无需特别安装。
 
 您可以在终端中输入`pip install cyaron`，安装 CYaRon 。
 
