@@ -13,8 +13,10 @@ CYaRon 的工具包可以帮助你写出 Python 数据生成器。通过使用�
 
 要详细了解 CYaRon 的各部分，可以查看**右侧侧边栏**中的各文档页面。
 
-**贡献者**
+**贡献**
 
-请查看[光荣榜](https://github.com/luogu-dev/cyaron/wiki/光荣榜)页面，衷心感谢他们对CYaRon项目的付出。
+所有的贡献者请查看[光荣榜](https://github.com/luogu-dev/cyaron/wiki/光荣榜)页面，衷心感谢他们对CYaRon项目的付出。
 
-欢迎您对 CYaRon 做出贡献。若您有希望我们加入的功能，可以给我们提出 Issue ，或者自己动手实现，然后发起 Pull Request。
+欢迎您对 CYaRon 做出贡献。若您有希望加入的功能，可以给我们提出 Issue ，或者自己动手实现，然后发起 Pull Request。
+
+有关于如何做出贡献的更详细内容，请查看[如何做出贡献](https://github.com/luogu-dev/cyaron/wiki/%E5%A6%82%E4%BD%95%E5%81%9A%E5%87%BA%E8%B4%A1%E7%8C%AE)。
