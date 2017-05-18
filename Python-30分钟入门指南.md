@@ -24,11 +24,13 @@ Python2 和 Python3 有些不太兼容的地方，但是 CYaRon 尽可能两者�
 
 如果要更新 CYaRon，您可以输入`pip --upgrade`。
 
-您也可以在github中下载或者clone。不过这一部分就没打算展开讲了。
-### Linux（以NOI Linux为例）
-绝大部分Linux发行版自带Python，无需特别安装。
+您也可以在 GitHub 中下载或者克隆。不过这一部分就没打算展开讲了。
 
-您可以在命令提示符中输入`pip install cyaron`，安装 CYaRon 。
+### Linux
+
+绝大部分 Linux 发行版自带 Python，无需特别安装。
+
+您可以在终端中输入`pip install cyaron`，安装 CYaRon 。
 
 如果要更新 CYaRon，您可以输入`pip --upgrade`。
 
