@@ -7,9 +7,9 @@
 ## 为什么我们要准备一个30分钟入门指南？
 按理说，在一个库中加入一个从零开始学习某语言的指南是挺搞笑的事情，但是为了节省您的学习成本，我们搬运了一个入门指南。
 
-Python2 和 Python3 有些不太兼容的地方，但是CYaRon尽可能两者都兼容。
+Python2 和 Python3 有些不太兼容的地方，但是 CYaRon 尽可能两者都兼容。
 
-本教程讲述Python3。
+本教程讲述 Python3 。
 
 本指南部分转载自 https://learnxinyminutes.com/docs/python3/ 
 ## 环境安装
