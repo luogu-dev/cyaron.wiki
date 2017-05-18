@@ -1,7 +1,7 @@
 # Python 30分钟入门指南
 ## 为什么oier要学Python？
 - CYaRon 建立在 Python 上；
-- Python 语言特性简洁明了，使用Python写测试数据生成器和对拍器，无论是否使用 CYaRon，比编写 C++ 事半功倍。借助 CYaRon 更是如虎添翼；
+- Python 语言特性简洁明了，使用 Python 写测试数据生成器和对拍器，无论是否使用 CYaRon，比编写 C++ 事半功倍。借助 CYaRon 更是如虎添翼；
 - Python 学习成本很低，只要您熟练掌握 C++/Pascal，您只要花30分钟看完本文并完成实验，即可初步掌握 Python，并使用CYaRon编写脚本；
 - NOI Linux (Ubuntu) 自带Python，这意味着它可以是您在考场上虐题时的最佳拍档。
 ## 为什么我们要准备一个30分钟入门指南？
