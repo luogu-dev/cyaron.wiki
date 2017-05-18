@@ -28,7 +28,7 @@
 
 [提高运行效率](https://github.com/luogu-dev/cyaron/wiki/%E6%8F%90%E9%AB%98%E8%BF%90%E8%A1%8C%E6%95%88%E7%8E%87)
 
-[数学相关]()
+[数学相关](https://github.com/luogu-dev/cyaron/wiki/%E6%95%B0%E5%AD%A6%E7%9B%B8%E5%85%B3)
 
 **贡献相关**
 
