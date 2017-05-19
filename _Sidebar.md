@@ -6,10 +6,6 @@
 
 [基本入门](https://github.com/luogu-dev/cyaron/wiki/%E5%9F%BA%E6%9C%AC%E5%85%A5%E9%97%A8)
 
-[工具函数](https://github.com/luogu-dev/cyaron/wiki/工具函数)
-
-[常用常数](https://github.com/luogu-dev/cyaron/wiki/常用常数)
-
 [输入输出 IO](https://github.com/luogu-dev/cyaron/wiki/输入输出-IO)
 
 [图 Graph](https://github.com/luogu-dev/cyaron/wiki/%E5%9B%BE-Graph)
@@ -23,6 +19,12 @@
 [序列 Sequence](https://github.com/luogu-dev/cyaron/wiki/序列-Sequence)
 
 [对拍器 Compare](https://github.com/luogu-dev/cyaron/wiki/%E5%AF%B9%E6%8B%8D%E5%99%A8-Compare)
+
+[工具函数](https://github.com/luogu-dev/cyaron/wiki/工具函数)
+
+[常用常数](https://github.com/luogu-dev/cyaron/wiki/常用常数)
+
+[数学函数](https://github.com/luogu-dev/cyaron/wiki/%E6%95%B0%E5%AD%A6%E5%87%BD%E6%95%B0)
 
 **高级使用**
 
