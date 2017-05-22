@@ -37,6 +37,6 @@ tree = Graph.tree(n) # 生成一棵n个节点的随机树
 tree = Graph.tree(n, 0.4, 0.35) # 生成一棵n个节点的树，其中40%的节点呈现链状，35%的节点呈现菊花图状，剩余25%的节点随机加入
 binary_tree = Graph.binary_tree(n) # 生成一棵n个节点的随机二叉树
 binary_tree = Graph.binary_tree(n, 0.4, 0.35) # 生成一棵n个节点的二叉树，其中节点有40%的概率是左儿子，35%的概率是右儿子，25%的概率被随机选择
-graph = Graph.hack_spfa(n) # 生成一个n点，n+2边的图，具有卡SPFA的特点
-graph = Graph.hack_spfa(n, extraedg=m) # 生成一个n点，n+m边的图，具有卡SPFA的特点
+graph = Graph.hack_spfa(n) # 生成一个n点，1.5*n(下取整)边的图，具有卡SPFA的特点
+graph = Graph.hack_spfa(n, extra_edge=m) # 生成一个n点，1.5*n+m(下取整)边的图，具有卡SPFA的特点
 ```
