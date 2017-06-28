@@ -5,6 +5,7 @@ String库可以帮您生成各种随机字符串、单词、句子、段落等�
 ```python
 str = String.random(5) # 生成一个5个字母的单词，从小写字母中随机选择
 str = String.random((10, 20), charset="abcd1234") # 生成一个10到20个字母之间的单词，从abcd1234共8个字符中随机选择
+str = String.random(10, charset="#######...") # 生成一个10个字母的只有'#'和'.'组成的字符串，'#'的可能性是70%，'.'可能30%。
 str = String.random(None, charset=["foo", "bar"]) # 从foo、bar两个单词中随机选择一个返回
 # charset参数对于以下所有指令也有效。
 
