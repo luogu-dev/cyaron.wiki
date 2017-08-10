@@ -12,7 +12,7 @@ graph.add_edge(1, 5) # 建立一条从1到5，权值为1的边，若是无向图
 graph.add_edge(1, 6, weight=3) # 建立一条从1到6，权值为3的边，若是无向图，还会建立从6到1的边
 
 graph.edges # 一个邻接表数组，每一维度i保存的是i点出发的所有边，以Edge对象存储
-for edge in graph.iterate_edges: # 遍历所有边，其中edge内保存的也是Edge对象
+for edge in graph.iterate_edges(): # 遍历所有边，其中edge内保存的也是Edge对象
     edge.start # 获取这条边的起点
     edge.end # 获取这条边的终点
     edge.weight # 获取这条边的边权
