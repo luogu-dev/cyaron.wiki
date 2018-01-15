@@ -21,6 +21,7 @@ for edge in graph.iterate_edges(): # 遍历所有边，其中edge内保存的也
 io.input_writeln(graph) # 输出这个图，以每条边u v w一行的格式
 io.input_writeln(graph.to_str(shuffle=True)) # 打乱边的顺序并输出这个图
 io.input_writeln(graph.to_str(output=my_func)) # 使用my_func函数替代默认的输出函数，请查看源代码以理解使用方法
+io.input_writeln(graph.to_str(output=Edge.unweighted_edge)) # 输出无权图，以每条边u v一行的格式
 ```
 不过在大多数情况下您不需要手动建图，我们为您准备了大量模板，用法如下：
 ```python
