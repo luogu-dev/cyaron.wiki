@@ -40,4 +40,9 @@ binary_tree = Graph.binary_tree(n) # 生成一棵n个节点的随机二叉树
 binary_tree = Graph.binary_tree(n, 0.4, 0.35) # 生成一棵n个节点的二叉树，其中节点有40%的概率是左儿子，35%的概率是右儿子，25%的概率被随机选择
 graph = Graph.hack_spfa(n) # 生成一个n点，1.5*n(下取整)边的图，具有卡SPFA的特点
 graph = Graph.hack_spfa(n, extra_edge=m) # 生成一个n点，1.5*n+m(下取整)边的图，具有卡SPFA的特点
+# 下列方法生成的图保证连通
+# 支持 self_loop, repeated_edges, weight_limit, weight_gen 参数，但不支持 directed，DAG 的 self_loop 默认为 False
+graph = Graph.DAG(n, m) # 生成一个 n 点，m 边的有向无环图
+graph = Graph.DAG(n, m, loop=True) # 生成一个 n 点，m 边的有向有环图
+graph = Graph.UDAG(n, m) # 生成一个 n 点，m 边的无向联通图
 ```
