@@ -35,7 +35,6 @@ while True:
     Compare.program("a.exe", "b.exe", input=input_io, std_program="std.exe") 
 # 不断地生成测试数据（这里是1到100的随机数），然后放到a.exe，b.exe中，分别以std.exe为标准进行对拍比较
 # CYaRon 现在使用多线程比较器，原 stop_on_incorrect 参数现已 deprecated 且无实际作用。
-# 并在工作目录下输出a.exe.out, std.out, error_input.in三个文件方便您进一步调试。
 ```
 对于对拍程序的附加提示：CYaRon将每一个参数视为shell命令执行，也就是说在Linux下有必要写成`./a`, `./b`等。
 
